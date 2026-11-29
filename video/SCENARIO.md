@@ -1,20 +1,22 @@
-# Vidéo hook — « Arrêtez de faire ça »
+# Vidéo hook — « Arrêtez de faire ça » (v3, style manga)
 
-Format : 1080×1920 (9:16), 30 fps, durée 9,5 s — prêt pour TikTok / Reels / Shorts.
+Format : 1080×1920 (9:16), 30 fps, durée 19,3 s — prêt pour TikTok / Reels / Shorts.
+
+Personnage en illustration manga/anime (cel shading), 4 scènes avec coupes flash blanches,
+zooms dynamiques, secousse caméra sur l'impact, sound design (whoosh, risers, impacts).
 
 ## Scénario
 
-| Temps | Plan | Texte à l'écran | Son |
+| Temps | Scène | Texte à l'écran | Voix off |
 |---|---|---|---|
-| 0–3 s | Plan 1 : main qui soulève la tasse, zoom avant | « ARRÊTEZ DE FAIRE ÇA » | Whoosh d'ouverture |
-| 3–6,2 s | Plan 2 : main qui claque la tasse, zoom sec + secousse caméra | « SI VOUS VOULEZ » / « GAGNER DU TEMPS ! » (jaune) | Riser + impact grave à la coupe |
-| 6,2–9,5 s | Plan 3 : main qui referme le laptop, zoom avant | « EN 10 SECONDES. » (jaune) | Whoosh + impact |
+| 0–5,8 s | Hook : personnage qui claque sa tasse | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » | « Si vous faites encore cette erreur, vous perdez un temps fou. Voici comment changer ça, en dix secondes. » |
+| 5,8–10 s | L'erreur : personnage submergé, tâches répétées | « L'ERREUR : / VOUS RECOMMENCEZ / TOUT DE ZÉRO » | « L'erreur : vous recommencez chaque tâche de zéro, encore et encore. » |
+| 10–15,4 s | La solution : personnage qui duplique son document | « 1. FAITES-LE UNE FOIS / 2. ENREGISTREZ EN MODÈLE / 3. RÉUTILISEZ TOUJOURS » | « La solution : faites-le une fois, enregistrez-le en modèle, et réutilisez-le tout le temps. » |
+| 15,4–19,3 s | Appel à l'action : personnage qui pointe vers le spectateur | « ENREGISTRE CETTE VIDÉO ! / APPLIQUE DÈS AUJOURD'HUI » | « Enregistrez cette vidéo, et appliquez-le dès aujourd'hui. » |
 
-Voix off (voix neuronale FR, débit +12 %) : « Si vous faites encore cette erreur, vous perdez un temps fou. Voici comment changer ça en 10 secondes. »
-
-Sous-titres de la voix off affichés en bas de l'écran sur les 3 plans.
+Sous-titres de la voix off affichés en bas de l'écran sur les scènes 1 à 3.
 
 ## Fichiers
 
-- `hook-arretez-ca.mp4` — vidéo finale (v2)
-- `visuel-plan1.jpg`, `visuel-plan2.jpg`, `visuel-plan3.jpg` — visuels sources (IA)
+- `hook-arretez-ca.mp4` — vidéo finale (v3)
+- `visuel-plan1.jpg` … `visuel-plan4.jpg` — visuels manga sources (IA)

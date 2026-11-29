@@ -1,22 +1,45 @@
-# Vidéo hook — « Arrêtez de faire ça » (v3, style manga)
+# Série de vidéos hook — « Arrêtez de faire ça »
 
-Format : 1080×1920 (9:16), 30 fps, durée 19,3 s — prêt pour TikTok / Reels / Shorts.
+Format commun : 1080×1920 (9:16), 30 fps, ~20 s — prêt pour TikTok / Reels / Shorts.
+Style : illustration manga/anime (cel shading), personnage récurrent, coupes flash blanches,
+zooms dynamiques, secousse caméra, sound design (whoosh, risers, impacts), voix off FR naturelle.
 
-Personnage en illustration manga/anime (cel shading), 4 scènes avec coupes flash blanches,
-zooms dynamiques, secousse caméra sur l'impact, sound design (whoosh, risers, impacts).
+Structure de chaque vidéo : Hook → L'erreur → La solution (3 étapes) → Appel à l'action.
 
-## Scénario
+## 1. `hook-arretez-ca.mp4` — Le modèle réutilisable
 
-| Temps | Scène | Texte à l'écran | Voix off |
-|---|---|---|---|
-| 0–5,8 s | Hook : personnage qui claque sa tasse | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » | « Si vous faites encore cette erreur, vous perdez un temps fou. Voici comment changer ça, en dix secondes. » |
-| 5,8–10 s | L'erreur : personnage submergé, tâches répétées | « L'ERREUR : / VOUS RECOMMENCEZ / TOUT DE ZÉRO » | « L'erreur : vous recommencez chaque tâche de zéro, encore et encore. » |
-| 10–15,4 s | La solution : personnage qui duplique son document | « 1. FAITES-LE UNE FOIS / 2. ENREGISTREZ EN MODÈLE / 3. RÉUTILISEZ TOUJOURS » | « La solution : faites-le une fois, enregistrez-le en modèle, et réutilisez-le tout le temps. » |
-| 15,4–19,3 s | Appel à l'action : personnage qui pointe vers le spectateur | « ENREGISTRE CETTE VIDÉO ! / APPLIQUE DÈS AUJOURD'HUI » | « Enregistrez cette vidéo, et appliquez-le dès aujourd'hui. » |
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Personnage qui claque sa tasse | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–10 s | Personnage submergé | « L'ERREUR : VOUS RECOMMENCEZ TOUT DE ZÉRO » |
+| 10–15,4 s | Personnage qui duplique son document | « 1. FAITES-LE UNE FOIS / 2. ENREGISTREZ EN MODÈLE / 3. RÉUTILISEZ TOUJOURS » |
+| 15,4–19,3 s | Personnage qui pointe le spectateur | « ENREGISTRE CETTE VIDÉO ! / APPLIQUE DÈS AUJOURD'HUI » |
 
-Sous-titres de la voix off affichés en bas de l'écran sur les scènes 1 à 3.
+## 2. `hook-2-notifications.mp4` — Les notifications
 
-## Fichiers
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Personnage choqué par son téléphone | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–10,1 s | Personnage submergé de notifications | « L'ERREUR : VOUS RÉPONDEZ À TOUT » |
+| 10,1–15,8 s | Personnage qui pose le téléphone à l'endroit | « 1. COUPEZ LES NOTIFICATIONS / 2. RÉPONDEZ À HEURES FIXES / 3. DEUX FOIS PAR JOUR » |
+| 15,8–20,1 s | CTA | « ENREGISTRE CETTE VIDÉO ! / REPENEZ LE CONTRÔLE » |
 
-- `hook-arretez-ca.mp4` — vidéo finale (v3)
-- `visuel-plan1.jpg` … `visuel-plan4.jpg` — visuels manga sources (IA)
+## 3. `hook-3-emails.mp4` — Les emails le matin
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Explosion d'emails sur le laptop | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–9,6 s | Personnage noyé sous les enveloppes | « L'ERREUR : LES EMAILS DIRIGENT VOTRE JOURNÉE » |
+| 9,6–16,5 s | Personnage concentré, « 1 » géant | « 1. D'ABORD LA TÂCHE CLÉ / 2. PENDANT 90 MINUTES / 3. LES EMAILS ATTENDRONT » |
+| 16,5–20,2 s | CTA | « ENREGISTRE CETTE VIDÉO ! / TESTEZ DEMAIN MATIN » |
+
+## 4. `hook-4-liste.mp4` — Tout garder dans sa tête
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Pensées qui débordent de la tête | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–8,8 s | Personnage perdu, gribouillis | « L'ERREUR : VOUS GARDEZ TOUT DANS VOTRE TÊTE » |
+| 8,8–16,5 s | Personnage qui coche sa checklist | « 1. VIDEZ TOUT SUR UNE LISTE / 2. UNE FOIS PAR JOUR / 3. RÉFLÉCHIR, PAS STOCKER » |
+| 16,5–20,5 s | CTA | « ENREGISTRE CETTE VIDÉO ! / VIDEZ VOTRE TÊTE CE SOIR » |
+
+Les visuels sources (IA) sont dans ce dossier : `visuel-plan*.jpg`, `plan-*.jpg`.

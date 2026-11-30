@@ -43,3 +43,21 @@ Structure de chaque vidéo : Hook → L'erreur → La solution (3 étapes) → A
 | 16,5–20,5 s | CTA | « ENREGISTRE CETTE VIDÉO ! / VIDEZ VOTRE TÊTE CE SOIR » |
 
 Les visuels sources (IA) sont dans ce dossier : `visuel-plan*.jpg`, `plan-*.jpg`.
+
+## 5. `hook-5-multitache.mp4` — Le multitâche
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Personnage qui jongle avec tout | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–8,9 s | Personnage multiplié, éparpillé | « L'ERREUR : TROP DE CHOSES EN MÊME TEMPS » |
+| 8,9–14,5 s | Personnage zen sous un spot | « 1. UNE SEULE TÂCHE À LA FOIS / 2. TÉLÉPHONE EN MODE AVION / 3. JUSQU'AU BOUT » |
+| 14,5–18,2 s | CTA | « ENREGISTRE CETTE VIDÉO ! / TESTEZ DÈS AUJOURD'HUI » |
+
+## 6. `hook-6-perfectionnisme.mp4` — Le perfectionnisme
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Personnage qui gomme sans fin | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–9,3 s | Personnage en boucle, épuisé | « L'ERREUR : VOUS CHERCHEZ LA PERFECTION » |
+| 9,3–15,6 s | Personnage fier, tampon « FINI » | « 1. VERSION RAPIDE D'ABORD / 2. AMÉLIOREZ ENSUITE / 3. FINI VAUT MIEUX QUE PARFAIT » |
+| 15,6–19,3 s | CTA | « ENREGISTRE CETTE VIDÉO ! / LANCEZ-VOUS AUJOURD'HUI » |

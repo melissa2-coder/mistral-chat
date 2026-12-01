@@ -61,3 +61,14 @@ Les visuels sources (IA) sont dans ce dossier : `visuel-plan*.jpg`, `plan-*.jpg`
 | 5,8–9,3 s | Personnage en boucle, épuisé | « L'ERREUR : VOUS CHERCHEZ LA PERFECTION » |
 | 9,3–15,6 s | Personnage fier, tampon « FINI » | « 1. VERSION RAPIDE D'ABORD / 2. AMÉLIOREZ ENSUITE / 3. FINI VAUT MIEUX QUE PARFAIT » |
 | 15,6–19,3 s | CTA | « ENREGISTRE CETTE VIDÉO ! / LANCEZ-VOUS AUJOURD'HUI » |
+
+## 7. `hook-7-pieges.mp4` — Édition « Home Alone » : tendez des pièges à vos distractions
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Personnage malin qui tend un piège (déco de Noël) | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–8,6 s | Distractions masquées qui volent son temps | « L'ERREUR : LES DISTRACTIONS À PORTÉE DE MAIN » |
+| 8,6–18,1 s | Victoire : les distractions prises au piège | « 1. CACHEZ LE TÉLÉPHONE / 2. BLOQUEZ LES APPS / 3. BUREAU VIDE » |
+| 18,1–21,7 s | CTA | « ENREGISTRE CETTE VIDÉO ! / PRÉPAREZ VOS PIÈGES CE SOIR » |
+
+Voix off : « La solution : tendez-leur des pièges, comme Kevin dans Maman, j'ai raté l'avion. Téléphone caché, applications bloquées, bureau vide. »

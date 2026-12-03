@@ -83,3 +83,25 @@ Voix off : « La solution : tendez-leur des pièges, comme Kevin dans Maman, j'a
 | 19,7–23,7 s | CTA | « ENREGISTRE CETTE VIDÉO ! / PIÉGEZ TOUTE LA MAISON CE SOIR » |
 
 Voix off : « La solution : un piège par pièce. Téléphone dehors dans la chambre, applications bloquées au bureau, télé éteinte dans le salon. »
+
+## 9. `hook-9-reveil.mp4` — Le réveil cambrioleur
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Réveil masqué qui vole les heures pendant le sommeil | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–8,2 s | Personnage enchevêtré dans les draps | « L'ERREUR : VOUS REPORTEZ LE RÉVEIL 5 FOIS » |
+| 8,2–18,5 s | Personnage debout, triomphant au lever du soleil | « 1. RÉVEIL LOIN DU LIT / 2. DEBOUT DÈS LE 1ER BIP / 3. FINI LES MATINÉES VOLÉES » |
+| 18,5–22,4 s | CTA | « ENREGISTRE CETTE VIDÉO ! / PRÉPAREZ LE PIÈGE CE SOIR » |
+
+Voix off : « La solution : posez le réveil de l'autre côté de la chambre, et levez-vous à la première sonnerie. Le jeu est terminé. »
+
+## 10. `hook-10-boss.mp4` — Le boss final
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Combat de boss : face au monstre de checklist géant | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–9,2 s | Personnage caché derrière le canapé | « L'ERREUR : VOUS FUYEZ LE BOSS FINAL » |
+| 9,2–19 s | Victoire à l'épée-crayon, confettis de cases cochées | « 1. NOMMEZ VOTRE BOSS / 2. ATTAQUEZ-LE EN PREMIER / 3. PETITS COUPS RÉPÉTÉS » |
+| 19–22,7 s | CTA | « ENREGISTRE CETTE VIDÉO ! / CHOISISSEZ VOTRE BOSS AUJOURD'HUI » |
+
+Voix off : « La solution : affrontez-le en premier, avec des petits coups répétés. Vingt minutes suffisent pour commencer. »

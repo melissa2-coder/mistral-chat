@@ -72,3 +72,14 @@ Les visuels sources (IA) sont dans ce dossier : `visuel-plan*.jpg`, `plan-*.jpg`
 | 18,1–21,7 s | CTA | « ENREGISTRE CETTE VIDÉO ! / PRÉPAREZ VOS PIÈGES CE SOIR » |
 
 Voix off : « La solution : tendez-leur des pièges, comme Kevin dans Maman, j'ai raté l'avion. Téléphone caché, applications bloquées, bureau vide. »
+
+## 8. `hook-8-noel.mp4` — Noël : un piège par pièce
+
+| Temps | Scène | Texte à l'écran |
+|---|---|---|
+| 0–5,8 s | Sourire malicieux : piège dans une chambre décorée de Noël | « ARRÊTEZ DE FAIRE ÇA / SI VOUS VOULEZ / GAGNER DU TEMPS ! » |
+| 5,8–9,5 s | Distractions masquées envahissent le salon | « L'ERREUR : VOS DISTRACTIONS PARTOUT » |
+| 9,5–19,7 s | Victoire devant le sapin : pièges déclenchés | « 1. CHAMBRE : TÉLÉPHONE DEHORS / 2. BUREAU : APPS BLOQUÉES / 3. SALON : TÉLÉ ÉTEINTE » |
+| 19,7–23,7 s | CTA | « ENREGISTRE CETTE VIDÉO ! / PIÉGEZ TOUTE LA MAISON CE SOIR » |
+
+Voix off : « La solution : un piège par pièce. Téléphone dehors dans la chambre, applications bloquées au bureau, télé éteinte dans le salon. »
